@@ -122,6 +122,9 @@ public class Lab5Task2 extends Application {
 
         priceMap.put("Steak", 550.0);
         priceMap.put("Grilled Chicken", 5.00);
+
+        priceMap.put("Cream pie" ,6.00);
+        priceMap.put("Apple pie", 4.00);
     }
 
     private void addItem(String itemName) {
